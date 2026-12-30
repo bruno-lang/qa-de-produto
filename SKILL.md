@@ -1,6 +1,6 @@
 ---
 name: qa-de-produto
-description: QA (quality assurance) de site, app, Space, protótipo ou página antes de entregar ao Bruno — testar como usuário de verdade no celular e no computador, caçar bug de navegação, filtro que não filtra, gráfico ilegível, imagem faltando, texto de bastidor e cara de IA, com evidência em print e reteste depois da correção. Use sempre que uma tela/site/app for criado ou alterado e for ser entregue, quando o Bruno pedir "testa", "faz QA", "revisa", "confere se está funcionando", e antes de publicar qualquer coisa. O Bruno não é o QA: quem constrói, testa; ele só valida o resultado.
+description: "QA (quality assurance) de site, app, Space, protótipo ou página antes de entregar ao Bruno — testar como usuário de verdade no celular e no computador, caçar bug de navegação, filtro que não filtra, gráfico ilegível, imagem faltando, texto de bastidor e cara de IA, com evidência em print e reteste depois da correção. Use sempre que uma tela/site/app for criado ou alterado e for ser entregue, quando o Bruno pedir \"testa\", \"faz QA\", \"revisa\", \"confere se está funcionando\", e antes de publicar qualquer coisa. O Bruno não é o QA: quem constrói, testa; ele só valida o resultado."
 ---
 
 # QA de Produto — testar antes de entregar
@@ -77,7 +77,7 @@ Checklist acha defeito de tela. Humano acha defeito de caminho. Rode nesta ordem
 - [ ] Cobertura/limitação dita em linguagem de visitante, no lugar certo (ex.: aba Base), sem esconder o que falta.
 - [ ] Sem dado = "— Sem dado", nunca zero falso nem espaço em branco misterioso.
 
-### 7. Cara de IA (passada anti-slop, com a Marcela)
+### 7. Cara de IA (passada anti-slop)
 - [ ] Sem gradiente, glow, glassmorphism, emoji na interface, selo/bolinha decorativa, caixa-alta decorativa, numeração decorativa.
 - [ ] Uma cor de destaque; sem card dentro de card; título que diz a conclusão, sem subtítulo repetindo o título.
 - [ ] Olhe os prints com olho de estranho: simetria demais, card tudo igual, texto genérico e espaçamento uniforme entregam IA. Corrija antes de entregar.
